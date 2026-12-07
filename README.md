@@ -86,26 +86,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bureau Of Safety And Environmental Enforcement Domain Security](https://apis.io/security/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-domain-security/)
-- [Bureau Of Safety And Environmental Enforcement Vulnerability Disclosure](https://apis.io/security/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-vulnerability-disclosure/)
+- [Bureau of Safety and Environmental Enforcement Domain Security](https://apis.io/security/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-domain-security/)
+- [Bureau of Safety and Environmental Enforcement Vulnerability Disclosure](https://apis.io/security/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bureau Of Safety And Environmental Enforcement Plans Pricing](https://apis.io/plans/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-plans-pricing/)
+- [Bureau of Safety and Environmental Enforcement Plans Pricing](https://apis.io/plans/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bureau Of Safety And Environmental Enforcement Rate Limits](https://apis.io/rate-limits/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-rate-limits/)
+- [Bureau of Safety and Environmental Enforcement Rate Limits](https://apis.io/rate-limits/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bureau Of Safety And Environmental Enforcement Finops](https://apis.io/finops/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-finops/)
+- [Bureau of Safety and Environmental Enforcement Finops](https://apis.io/finops/bureau-of-safety-and-environmental-enforcement/bureau-of-safety-and-environmental-enforcement-finops/)
 
 ## Where to find this API
 
@@ -123,18 +123,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 25.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 38.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 5.4** — agent-aware
+**Agent readiness 5.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,6 +157,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Government & Public Sector
 
